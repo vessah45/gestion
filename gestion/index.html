@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="body">
+    <div class="appcontainer">
+        <header>
+            <h1>Mes recette</h1>
+            <button type="button" class="addBox" onclick="addBox()"><i class="fa-solid fa-plus"></i>Nouvelle Recette</button>
+        </header>
+        <div class="container">
+            <div class="barre">
+                <div class="cercle" ></div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="containerRecette">
+        <button onclick="closeall()" class="clearAll"><i class="fa-solid fa-xmark" ></i></button>
+        <div class="Recettecontainer">
+            <!--pour contenir les Recettes-->
+        </div>
+    </div>
+
+    <div class="form">
+        <form id="Recetteform">
+    <i class="fa-solid fa-xmark" onclick="closebox()"></i>
+            <fieldset class="fieldset">
+                <legend class="legend">Nouvell Recette</legend>
+                <label for="Nom">Nom</label>
+                <input type="text" name="Nom" id="nomRecette" maxlength="40"><br>
+                <label for="Temps">Temps (minute)</label>
+                <input type="text" name="Temps" id="timeRecette" maxlength="40"><br>
+                <label for="categorie">categories</label>
+                <select name="select" id="seclectCategories">
+                    <option value="Entrer">Entrer</option>
+                    <option value="plat principal">plat principal</option>
+                    <option value="Dessert">dessert</option>
+                </select><br>
+                <label for="ing">ingrediant</label>
+                <textarea name="ing" id="ingRecette" placeholder="Ex:tomate,......"></textarea><br>
+                <label for="instruct">instruction</label>
+                <textarea name="instruct" id="instructRecette"></textarea>
+                <br>
+                <button onclick="addRecette()" class="sendBtn" type="submit">enregistrer</button>
+            </fieldset>
+        </form>
+    </div>
+
+
+    <script src="https://kit.fontawesome.com/16113b323f.js" crossorigin="anonymous"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
